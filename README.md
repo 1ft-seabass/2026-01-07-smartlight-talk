@@ -48,6 +48,8 @@ https://www.1ft-seabass.jp/memo/2026/2026-01-05-ai-collaboration-patterns-first-
   - https://qiita.com/syukan3/items/f5bc8c25a4bf2913f199
 - Eleventy is a simpler static site generator
   - https://www.11ty.dev/
+- 自分のブログが WordPress から Eleventy に移行して Jamstack な運用に移行できたメモ - 1ft-seabass.jp.MEMO
+  - https://www.1ft-seabass.jp/memo/2025/2025-06-14-my-blog-shift-drom-wp-to-11ty/
 
 ## 議論のポイント（以下 Rimo による AI 議事録まとめです）
 
